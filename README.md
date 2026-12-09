@@ -1,5 +1,5 @@
 # Ex04 Time Table
-## Date:5/12/26
+## Date:4/12/26
 
 ## AIM
 To write a html webpage page to display your slot timetable.
@@ -27,7 +27,7 @@ Add your course schedule using ```<td>``` tag.
 Execute the program using runserver command.
 
 ## PROGRAM
-...
+```
 
 from django.db import models
 
@@ -158,7 +158,7 @@ def timetable_view(request):
 
 
 
-...
+```
 ## OUTPUT
 <img width="1440" height="1120" alt="image" src="https://github.com/user-attachments/assets/3aa5b1db-a593-4d23-b991-fbe6a97cbd58" />
 
